@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111e">
+  <meta name="description" content="Artifact 6 - Advanced Public-Key Authentication and Identity Verification educational cryptography simulator.">
+  <title>Artifact 6 | Cryptography & Identity Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar" id="sidebar">
+    <a href="#overview" class="brand">
+      <div class="brand-icon">A6</div>
+      <div>
+        <strong>ARTIFACT<span> 06</span></strong>
+        <small>SECURITY SYSTEMS</small>
+      </div>
+    </a>
+
+    <div class="side-label">WORKSPACE</div>
+    <nav class="navigation">
+      <a href="#overview" class="nav-link active"><span>◈</span> Overview</a>
+      <a href="#authentication" class="nav-link"><span>⌘</span> Authentication</a>
+      <a href="#crypto-lab" class="nav-link"><span>⌬</span> Crypto Lab</a>
+      <a href="#security-lab" class="nav-link"><span>⚡</span> Security Testing</a>
+      <a href="#registry" class="nav-link"><span>▤</span> Key Registry</a>
+      <a href="#analytics" class="nav-link"><span>▥</span> Analytics</a>
+      <a href="#audit" class="nav-link"><span>◷</span> Audit Logs</a>
+    </nav>
+
+    <div class="side-label">PROJECT</div>
+    <nav class="navigation">
+      <a href="#architecture" class="nav-link"><span>⌘</span> Architecture</a>
+      <a href="#documentation" class="nav-link"><span>▧</span> Documentation</a>
+      <a href="#team" class="nav-link"><span>♧</span> Our Team</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="status-card">
+        <div class="status-heading">
+          <span class="live-dot"></span>
+          SYSTEM STATUS
+        </div>
+        <strong>Simulation Active</strong>
+        <small>Educational environment</small>
+      </div>
+      <div class="sidebar-footer">
+        ARTIFACT 06 · VERSION 1.0<br>
+        © 2026 PROJECT TEAM
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div class="top-left">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        <div>
+          <div class="breadcrumb">WORKSPACE / <span id="pageName">OVERVIEW</span></div>
+          <div class="page-heading">Security Command Center</div>
+        </div>
+      </div>
+      <div class="top-right">
+        <span class="environment"><span class="live-dot"></span> LOCAL SIMULATION</span>
+        <div class="avatar">A6</div>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- OVERVIEW -->
+      <section id="overview" class="section">
+        <div class="hero">
+          <div class="hero-content">
+            <div class="eyebrow"><span class="live-dot"></span> ADVANCED CRYPTOGRAPHY PROJECT</div>
+            <h1>Trust Through<br><span>Cryptographic Proof.</span></h1>
+            <p>
+              A public-key authentication and identity verification simulator
+              demonstrating digital signatures, fresh challenges, key
+              verification and replay protection.
+            </p>
+            <div class="hero-actions">
+              <a href="#authentication" class="btn btn-primary">Launch Authentication ↗</a>
+              <a href="#documentation" class="btn btn-outline">Explore Documentation</a>
+            </div>
+            <div class="hero-meta">
+              <span>● Educational Prototype</span>
+              <span>● Synthetic Accounts</span>
+              <span>● Browser-Based Cryptography</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="shield">
+              <div class="shield-inner">
+                <span class="shield-lock">⌑</span>
+                <span>VERIFIED</span>
+                <small>PUBLIC KEY SECURITY</small>
+              </div>
+            </div>
+            <div class="floating-tag tag-top">AES / RSA CONCEPTS</div>
+            <div class="floating-tag tag-bottom">DIGITAL SIGNATURES</div>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">SYSTEM INTELLIGENCE</div>
+            <h2>Platform Overview</h2>
+            <p>Live metrics from this browser session.</p>
+          </div>
+          <span class="date-display" id="currentDate">--</span>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-top"><span>REGISTERED IDENTITIES</span><span class="stat-icon">♧</span></div>
+            <strong id="userCount">03</strong>
+            <small>Fictional team accounts</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>CHALLENGES ISSUED</span><span class="stat-icon">⌁</span></div>
+            <strong id="challengeCount">00</strong>
+            <small>Authentication attempts</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>VERIFIED SESSIONS</span><span class="stat-icon">✓</span></div>
+            <strong id="verifiedCount">00</strong>
+            <small>Successful signatures</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>REJECTED ATTEMPTS</span><span class="stat-icon">⊘</span></div>
+            <strong id="rejectedCount">00</strong>
+            <small>Failed verification events</small>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel chart-panel">
+            <div class="panel-heading">
+              <div><h3>Authentication Activity</h3><p>Recent simulation events</p></div>
+              <span class="mini-tag">LIVE SESSION</span>
+            </div>
+            <div class="chart-wrap"><canvas id="activityChart"></canvas></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div><h3>Security Architecture</h3><p>Core system components</p></div>
+            </div>
+            <div class="component-list">
+              <div class="component"><span class="component-icon">01</span><div><strong>Client Signer</strong><small>Local private-key operations</small></div><span class="component-state">ACTIVE</span></div>
+              <div class="component"><span class="component-icon">02</span><div><strong>Challenge Service</strong><small>Random challenge generation</small></div><span class="component-state">ACTIVE</span></div>
+              <div class="component"><span class="component-icon">03</span><div><strong>Key Registry</strong><small>Public-key management</small></div><span class="component-state">ACTIVE</span></div>
+              <div class="component"><span class="component-icon">04</span><div><strong>Signature Verifier</strong><small>Cryptographic verification</small></div><span class="component-state">ACTIVE</span></div>
+            </div>
+          </article>
+        </div>
+
+        <article class="panel recent-panel">
+          <div class="panel-heading">
+            <div><h3>Recent Security Events</h3><p>Latest authentication activity</p></div>
+            <a href="#audit" class="text-link">View all events →</a>
+          </div>
+          <div id="recentEvents" class="event-list"><p class="empty-state">No authentication events yet. Start a simulation.</p></div>
+        </article>
+      </section>
+
+      <!-- AUTHENTICATION -->
+      <section id="authentication" class="section">
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">CHALLENGE–RESPONSE PROTOCOL</div>
+            <h2>Authentication Center</h2>
+            <p>Prove possession of an enrolled private key without transmitting it.</p>
+          </div>
+          <span class="mini-tag">ED25519</span>
+        </div>
+
+        <div class="panel auth-panel">
+          <div class="step-indicator">
+            <div class="step active" id="step1"><span>01</span> ACCOUNT</div>
+            <div class="step" id="step2"><span>02</span> CHALLENGE</div>
+            <div class="step" id="step3"><span>03</span> SIGNATURE</div>
+            <div class="step" id="step4"><span>04</span> VERIFY</div>
+          </div>
+
+          <div class="auth-grid">
+            <div class="auth-form">
+              <label for="accountSelect">SELECT REGISTERED IDENTITY</label>
+              <select id="accountSelect"><option value="">Loading accounts...</option></select>
+
+              <label for="serviceContext">SERVICE CONTEXT</label>
+              <input id="serviceContext" value="artifact6.authentication" maxlength="80">
+
+              <label for="sessionContext">SESSION IDENTIFIER</label>
+              <input id="sessionContext" readonly>
+
+              <div class="button-row">
+                <button class="btn btn-primary" id="challengeBtn">Generate Challenge ↗</button>
+                <button class="btn btn-outline" id="resetAuthBtn">Reset</button>
+              </div>
+            </div>
+
+            <div class="challenge-card">
+              <div class="eyebrow">SERVER CHALLENGE</div>
+              <div class="challenge-state" id="challengeState">WAITING</div>
+              <p class="challenge-label">RANDOM CHALLENGE VALUE</p>
+              <div class="challenge-value" id="challengeValue">No challenge generated</div>
+              <div class="challenge-info">
+                <div><small>EXPIRATION</small><strong id="challengeExpiry">--</strong></div>
+                <div><small>STATUS</small><strong id="challengeStatus">NOT ISSUED</strong></div>
+              </div>
+              <div class="progress-track"><div id="expiryProgress"></div></div>
+            </div>
+          </div>
+
+          <div class="signature-workflow">
+            <div>
+              <div class="eyebrow">CLIENT-SIDE SIGNING</div>
+              <h3>Digital Signature Generation</h3>
+              <p>The selected account's private key signs the challenge and its context locally.</p>
+            </div>
+            <button class="btn btn-primary" id="signBtn" disabled>Sign Challenge →</button>
+          </div>
+
+          <div class="signature-output">
+            <label>GENERATED SIGNATURE (BASE64)</label>
+            <textarea id="signatureOutput" readonly placeholder="Signature will appear here after signing..."></textarea>
+            <div class="privacy-note">🔒 Private key remains inside the browser and is never sent to a server.</div>
+          </div>
+
+          <div class="verification-result" id="verificationResult">
+            <div class="result-symbol">⌑</div>
+            <div><strong>Awaiting verification</strong><p>Generate and sign a challenge to begin.</p></div>
+          </div>
+
+          <button class="btn btn-success" id="verifyBtn" disabled>Verify Digital Signature ✓</button>
+        </div>
+      </section>
+
+      <!-- CRYPTO LAB -->
+      <section id="crypto-lab" class="section">
+        <div class="section-title">
+          <div><div class="eyebrow">CRYPTOGRAPHIC OPERATIONS</div><h2>Cryptography Laboratory</h2><p>Explore key pairs, message integrity and digital signatures.</p></div>
+        </div>
+
+        <div class="lab-grid">
+          <article class="panel">
+            <div class="panel-heading"><div><h3>Key Generation</h3><p>Generate an additional Ed25519 key pair.</p></div><span class="stat-icon">⌬</span></div>
+            <div class="algorithm-card"><strong>Ed25519</strong><span>Modern elliptic-curve signature scheme</span></div>
+            <button class="btn btn-primary full-btn" id="generateKeyBtn">Generate New Key Pair</button>
+            <div class="key-output"><label>PUBLIC KEY</label><textarea id="labPublicKey" readonly placeholder="Public key output..."></textarea></div>
+            <div class="key-output"><label>KEY FINGERPRINT · SHA-256</label><input id="labFingerprint" readonly placeholder="Fingerprint..."></div>
+            <div class="privacy-note">Private key is non-extractable and stays in browser memory.</div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><div><h3>Message Signing</h3><p>Sign a custom educational message.</p></div><span class="stat-icon">✎</span></div>
+            <label for="labMessage">MESSAGE TO SIGN</label>
+            <textarea id="labMessage" placeholder="Enter a message to sign...">Artifact 6 - Cryptographic Integrity Verification</textarea>
+            <button class="btn btn-primary full-btn" id="labSignBtn" disabled>Sign Message</button>
+            <div class="key-output"><label>GENERATED SIGNATURE</label><textarea id="labSignature" readonly placeholder="Signature output..."></textarea></div>
+            <button class="btn btn-outline full-btn" id="labVerifyBtn" disabled>Verify Message Signature</button>
+            <div id="labResult" class="inline-result">Generate a key pair to begin.</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECURITY LAB -->
+      <section id="security-lab" class="section">
+        <div class="section-title">
+          <div><div class="eyebrow">ADVERSARIAL TESTING</div><h2>Security Testing Lab</h2><p>Test controlled failure scenarios and observe the verifier's decisions.</p></div>
+        </div>
+
+        <div class="security-grid">
+          <article class="test-card"><div class="test-number">T01</div><h3>Wrong Signing Key</h3><p>Attempt verification with a different key pair.</p><button class="btn btn-outline test-btn" data-test="wrong">Run Test →</button><div class="test-result" id="test-wrong">NOT RUN</div></article>
+          <article class="test-card"><div class="test-number">T02</div><h3>Modified Signature</h3><p>Change signature bytes before verification.</p><button class="btn btn-outline test-btn" data-test="altered">Run Test →</button><div class="test-result" id="test-altered">NOT RUN</div></article>
+          <article class="test-card"><div class="test-number">T03</div><h3>Replay Attack</h3><p>Attempt to reuse a consumed challenge.</p><button class="btn btn-outline test-btn" data-test="replay">Run Test →</button><div class="test-result" id="test-replay">NOT RUN</div></article>
+          <article class="test-card"><div class="test-number">T04</div><h3>Expired Challenge</h3><p>Submit a challenge after its expiry time.</p><button class="btn btn-outline test-btn" data-test="expired">Run Test →</button><div class="test-result" id="test-expired">NOT RUN</div></article>
+          <article class="test-card"><div class="test-number">T05</div><h3>Revoked Public Key</h3><p>Try authentication using a revoked key.</p><button class="btn btn-outline test-btn" data-test="revoked">Run Test →</button><div class="test-result" id="test-revoked">NOT RUN</div></article>
+          <article class="test-card"><div class="test-number">T06</div><h3>Context Mismatch</h3><p>Verify a signature with an altered service context.</p><button class="btn btn-outline test-btn" data-test="context">Run Test →</button><div class="test-result" id="test-context">NOT RUN</div></article>
+        </div>
+        <div class="panel test-summary">
+          <div><div class="eyebrow">TEST ENVIRONMENT</div><h3>Controlled Security Evaluation</h3><p>Each test checks a defined rejection condition. These are live browser-session tests, not proof of production security.</p></div>
+          <button class="btn btn-outline" id="resetTestsBtn">Reset Test Results</button>
+        </div>
+      </section>
+
+      <!-- REGISTRY -->
+      <section id="registry" class="section">
+        <div class="section-title">
+          <div><div class="eyebrow">PUBLIC KEY MANAGEMENT</div><h2>Identity & Key Registry</h2><p>Review fictional enrolled accounts and their public-key status.</p></div>
+          <button class="btn btn-primary" id="refreshRegistryBtn">↻ Refresh Registry</button>
+        </div>
+        <div class="panel table-panel">
+          <div class="table-toolbar">
+            <input id="registrySearch" placeholder="Search account or key ID...">
+            <span class="mini-tag">SYNTHETIC RECORDS</span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>IDENTITY</th><th>ACCOUNT ID</th><th>KEY ID</th><th>FINGERPRINT</th><th>STATUS</th><th>ACTION</th></tr></thead>
+              <tbody id="registryBody"><tr><td colspan="6">Loading key registry...</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="privacy-note">Fingerprint is a compact key identifier, not proof of a real-world identity.</div>
+      </section>
+
+      <!-- ANALYTICS -->
+      <section id="analytics" class="section">
+        <div class="section-title">
+          <div><div class="eyebrow">SECURITY INTELLIGENCE</div><h2>Security Analytics</h2><p>Performance indicators calculated from actual simulator events.</p></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>TOTAL ATTEMPTS</span><span class="stat-icon">⌁</span></div><strong id="analyticsTotal">00</strong><small>Current session</small></article>
+          <article class="stat-card"><div class="stat-top"><span>ACCEPTANCE RATE</span><span class="stat-icon">✓</span></div><strong id="acceptRate">0%</strong><small>Successful / total attempts</small></article>
+          <article class="stat-card"><div class="stat-top"><span>REJECTION RATE</span><span class="stat-icon">⊘</span></div><strong id="rejectRate">0%</strong><small>Rejected / total attempts</small></article>
+          <article class="stat-card"><div class="stat-top"><span>ACTIVE KEYS</span><span class="stat-icon">⌑</span></div><strong id="activeKeys">03</strong><small>Non-revoked registered keys</small></article>
+        </div>
+        <div class="panel chart-panel">
+          <div class="panel-heading"><div><h3>Verification Outcomes</h3><p>Actual decisions in this session</p></div></div>
+          <div class="chart-wrap"><canvas id="outcomeChart"></canvas></div>
+        </div>
+      </section>
+
+      <!-- AUDIT -->
+      <section id="audit" class="section">
+        <div class="section-title">
+          <div><div class="eyebrow">SECURITY EVENT MONITORING</div><h2>Audit Trail</h2><p>Non-sensitive records of authentication operations.</p></div>
+          <button class="btn btn-outline" id="exportAuditBtn">↓ Export CSV</button>
+        </div>
+        <div class="panel table-panel">
+          <div class="table-toolbar">
+            <select id="auditFilter"><option value="all">All Events</option><option value="success">Successful</option><option value="rejected">Rejected</option><option value="system">System Events</option></select>
+            <span class="mini-tag">NO PRIVATE KEYS LOGGED</span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>TIMESTAMP</th><th>ACCOUNT</th><th>EVENT</th><th>OUTCOME</th><th>REASON CODE</th></tr></thead>
+              <tbody id="auditBody"><tr><td colspan="5">No events recorded.</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURE -->
+      <section id="architecture" class="section">
+        <div class="section-title"><div><div class="eyebrow">SYSTEM DESIGN</div><h2>Technical Architecture</h2><p>How the authentication components interact.</p></div></div>
+        <div class="panel architecture-panel">
+          <div class="architecture-flow">
+            <div class="architecture-node"><span>01</span><strong>CLIENT</strong><small>Local private-key signing</small></div>
+            <div class="flow-arrow">→</div>
+            <div class="architecture-node"><span>02</span><strong>CHALLENGE SERVICE</strong><small>Fresh random challenge</small></div>
+            <div class="flow-arrow">→</div>
+            <div class="architecture-node"><span>03</span><strong>VERIFIER</strong><small>Signature and state checks</small></div>
+            <div class="flow-arrow">→</div>
+            <div class="architecture-node"><span>04</span><strong>REGISTRY</strong><small>Registered public keys</small></div>
+          </div>
+          <div class="architecture-note"><span class="live-dot"></span> Private key stays on the client side. Only the signed response is used for verification.</div>
+        </div>
+        <div class="info-grid">
+          <article class="panel"><div class="eyebrow">CLIENT MODULE</div><h3>Key Custody</h3><p>Generates and uses the private key locally. The signing operation is separated from server-side verification.</p></article>
+          <article class="panel"><div class="eyebrow">CHALLENGE MODULE</div><h3>Freshness Control</h3><p>Creates unpredictable random values with account, session and expiry context.</p></article>
+          <article class="panel"><div class="eyebrow">VERIFICATION MODULE</div><h3>Integrity Validation</h3><p>Checks the signature, registered public key, context, challenge state and key status.</p></article>
+        </div>
+      </section>
+
+      <!-- DOCUMENTATION -->
+      <section id="documentation" class="section">
+        <div class="section-title"><div><div class="eyebrow">PROJECT KNOWLEDGE BASE</div><h2>Technical Documentation</h2><p>Cryptographic foundations and security design principles.</p></div></div>
+
+        <div class="docs-grid">
+          <article class="panel doc-card"><div class="eyebrow">01 / FUNDAMENTALS</div><h3>Public-Key Cryptography</h3><p>A key pair consists of a public key used for verification and a private key held by the client for signing.</p><div class="formula"> (pk, sk) ← KeyGen</div></article>
+          <article class="panel doc-card"><div class="eyebrow">02 / SIGNATURES</div><h3>Digital Signatures</h3><p>A signature supports message integrity and proof of possession of the corresponding signing key.</p><div class="formula">σ = Sign(sk, m)</div></article>
+          <article class="panel doc-card"><div class="eyebrow">03 / VERIFICATION</div><h3>Signature Validation</h3><p>The verifier checks the signature against the message and enrolled public key.</p><div class="formula">Verify(pk, m, σ)</div></article>
+          <article class="panel doc-card"><div class="eyebrow">04 / CHALLENGE</div><h3>Freshness & Replay Control</h3><p>Fresh, expiring, single-use challenges reduce the risk of accepting old responses.</p><div class="formula">ISSUED → CONSUMED</div></article>
+        </div>
+
+        <article class="panel documentation-detail">
+          <h3>Mathematical Authentication Model</h3>
+          <p>Let (pk, sk) represent a signing key pair, r a fresh random challenge and ctx the service, account and session context.</p>
+          <div class="formula large-formula">m = Encode(domain, account, session, r)</div>
+          <div class="formula large-formula">σ = Sign(sk, m)</div>
+          <div class="formula large-formula">Verify(pk, m, σ) → valid / invalid</div>
+          <p>The system accepts only if the signature is valid, the challenge is current and unused, the context matches and the key is active.</p>
+        </article>
+
+        <div class="info-grid">
+          <article class="panel"><h3>Threats Addressed</h3><ul><li>Wrong signing key</li><li>Modified signature</li><li>Replayed challenge</li><li>Expired challenge</li><li>Revoked public key</li><li>Context mismatch</li></ul></article>
+          <article class="panel"><h3>Residual Risks</h3><ul><li>Compromised endpoint</li><li>Enrollment takeover</li><li>Unsafe recovery process</li><li>Availability attacks</li><li>Implementation defects</li></ul></article>
+          <article class="panel"><h3>Future Enhancements</h3><ul><li>WebAuthn / passkeys</li><li>Multi-device enrollment</li><li>Secure key rotation</li><li>Role-based authorization</li><li>Persistent challenge storage</li></ul></article>
+        </div>
+      </section>
+
+      <!-- TEAM -->
+      <section id="team" class="section">
+        <div class="section-title"><div><div class="eyebrow">THE PEOPLE BEHIND ARTIFACT 06</div><h2>Meet Our Project Team</h2><p>Collaborative work in cryptography, identity security and system design.</p></div></div>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-avatar">KS</div>
+            <div class="team-role">PROJECT TEAM MEMBER</div>
+            <h3>Kaifa Shareef</h3>
+            <p>BSM-23-26</p>
+            <div class="team-divider"></div>
+            <span>PUBLIC-KEY AUTHENTICATION</span>
+          </article>
+          <article class="team-card">
+            <div class="team-avatar">HM</div>
+            <div class="team-role">PROJECT TEAM MEMBER</div>
+            <h3>Hadisa Mariyum</h3>
+            <p>BSM-23-18</p>
+            <div class="team-divider"></div>
+            <span>IDENTITY VERIFICATION</span>
+          </article>
+          <article class="team-card">
+            <div class="team-avatar">KA</div>
+            <div class="team-role">PROJECT TEAM MEMBER</div>
+            <h3>Kainat Aslam</h3>
+            <p>BSM-23-36</p>
+            <div class="team-divider"></div>
+            <span>SECURITY ANALYTICS</span>
+          </article>
+        </div>
+        <div class="team-banner"><div class="eyebrow">ADVANCED SYSTEM DESIGN & SECURITY ANALYTICS</div><h2>Security by Design.<br><span>Trust by Verification.</span></h2><p>Artifact 06 · Public-Key Authentication & Identity Verification</p></div>
+      </section>
+
+      <footer class="footer">
+        <div><strong>ARTIFACT 06</strong><p>Public-Key Authentication & Identity Verification</p></div>
+        <div class="footer-right">EDUCATIONAL PROTOTYPE · SYNTHETIC DATA · 2026</div>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
